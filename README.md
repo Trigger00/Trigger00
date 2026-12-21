@@ -1,6 +1,6 @@
 # Luis Bernabel Lozano
 
-roles:  senior data engineer, ML developer  
+roles:  Senior data engineer, ML developer  
 
 
 <img src="assets/stock-age.svg" width="100%" alt="Three units stay on the shelf, but a late receipt shows that one of them is older than first reported.">
@@ -8,8 +8,9 @@ roles:  senior data engineer, ML developer
 That animation is a five-row example from my [Inventory Age Audit](https://github.com/Trigger00/inventory-age-audit). Stock counts can balance while stock age is wrong.
 
 ## From work
- Data, Cloud , some AI/LLM stuff from scratch, and basically everything else from @likes. 
- 
+
+I build data solutions on AWS for big, high-demand retail businesses. I’ve also worked on the back end of a generative AI assistant and Models forecast. 
+
 ## Try breaking these
 
 - [**Inventory Age Audit**](https://github.com/Trigger00/inventory-age-audit): recalculating only the 25 products with late receipts, out of 500, matched a full rebuild of 100,000 simulated movements.
