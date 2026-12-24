@@ -1,6 +1,7 @@
-# Luis Bernabel Lozano
+# Luis B.
 
-roles:  Senior data engineer, ML developer  
+## Roles:  
+Senior data engineer, ML developer  
 
 
 <img src="assets/stock-age.svg" width="100%" alt="Three units stay on the shelf, but a late receipt shows that one of them is older than first reported.">
